@@ -1,0 +1,312 @@
+%%%%%%%%%%%%%%%%%
+% CV - Gabino Palma Lozada
+% Compila con pdfLaTeX, XeLaTeX o LuaLaTeX
+%%%%%%%%%%%%%%%%%
+
+\documentclass[10pt,a4paper,withhyper]{altacv}
+
+\geometry{
+  left=1.25cm,
+  right=1.25cm,
+  top=1.5cm,
+  bottom=1.5cm,
+  columnsep=1.2cm
+}
+
+\usepackage{paracol}
+
+\iftutex
+  \setmainfont{Roboto Slab}
+  \setsansfont{Lato}
+  \renewcommand{\familydefault}{\sfdefault}
+\else
+  \usepackage[rm]{roboto}
+  \usepackage[defaultsans]{lato}
+  \renewcommand{\familydefault}{\sfdefault}
+\fi
+
+% Colores
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\definecolor{DarkPastelRed}{HTML}{450808}
+\definecolor{PastelRed}{HTML}{8F0D0D}
+\definecolor{GoldenEarth}{HTML}{E7D192}
+
+\colorlet{name}{black}
+\colorlet{tagline}{PastelRed}
+\colorlet{heading}{DarkPastelRed}
+\colorlet{headingrule}{GoldenEarth}
+\colorlet{subheading}{PastelRed}
+\colorlet{accent}{PastelRed}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+\renewcommand{\namefont}{\Huge\rmfamily\bfseries}
+\renewcommand{\personalinfofont}{\footnotesize}
+\renewcommand{\cvsectionfont}{\LARGE\rmfamily\bfseries}
+\renewcommand{\cvsubsectionfont}{\large\bfseries}
+
+\renewcommand{\cvItemMarker}{{\small\textbullet}}
+\renewcommand{\cvRatingMarker}{\faCircle}
+
+\begin{document}
+
+\name{Gabino Palma Lozada}
+\tagline{Innovación Tecnológica \& Gestión de Proyectos TI}
+
+% Coloca foto.png en la misma carpeta
+\photoR{2.8cm}{foto}
+
+\personalinfo{
+  \email{admin@operadoresago.com}
+  \phone{771-318-9879}
+  \mailaddress{Ignacio Zaragoza 133, Valle del Palmar, 42084}
+  \location{Pachuca, Hidalgo, México}
+  \homepage{web.operadoresago.com}
+  \xtwitter{@PalmaGabino}
+  \linkedin{gabino-palma-lozada}
+}
+
+\makecvheader
+
+\columnratio{0.62}
+
+\begin{paracol}{2}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% COLUMNA IZQUIERDA
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\cvsection{Experiencia Profesional}
+
+\cvevent{Plataformas LMS \& Consultor TI}
+{Centro Universitario Hidalguense}
+{Mayo 2025 -- Actual}
+{Pachuca, Hidalgo}
+
+\begin{itemize}
+\item Administración de infraestructura TI, redes LAN/WAN, servidores y servicios institucionales.
+\item Diseño e implementación de proyectos de telecomunicaciones, telefonía IP y cableado estructurado.
+\item Gestión de infraestructura física de red, etiquetado, documentación técnica y buenas prácticas de cableado.
+\item Administración de plataformas tecnológicas, soporte especializado y estrategias de digitalización de procesos institucionales.
+\end{itemize}
+
+\divider
+
+\cvevent{Ingeniero de Soporte \& Redes}
+{Comercializadora Educa}
+{Abril 2024 -- Abril 2025}
+{Pachuca, Hidalgo}
+
+\begin{itemize}
+\item Instalación, mantenimiento y supervisión de torres autosoportadas y arriostradas para infraestructura de telecomunicaciones.
+\item Supervisión de redes internas y redes de clientes.
+\item Mantenimiento de repetidoras de Internet por microondas y fibra óptica.
+\item Monitoreo y optimización de infraestructura de red.
+\item Implementación de enlaces de datos y equipos de transmisión.
+\item Diagnóstico y resolución de incidencias técnicas.
+\end{itemize}
+
+\divider
+
+\cvevent{Consultor Comercial \& Experto en TI}
+{Totalplay Empresarial}
+{2013 -- 2018}
+{Pachuca, Hidalgo}
+
+\begin{itemize}
+\item Diseño e implementación de soluciones de conectividad empresarial.
+\item Implementación de fibra óptica, enlaces dedicados y VoIP.
+\item Asesoría tecnológica para clientes corporativos.
+\item Elaboración de propuestas técnicas y comerciales.
+\item Acompañamiento y soporte a clientes estratégicos.
+\end{itemize}
+
+\divider
+
+\cvevent{Líder de Proyectos de Infraestructura \& Telecomunicaciones}
+{Automatika}
+{Febrero 2003 -- Abril 2004}
+{Pachuca, Hidalgo}
+
+\begin{itemize}
+\item Supervisión de proyectos de telecomunicaciones.
+\item Instalación de redes de fibra óptica y microondas.
+\item Gestión de personal y contratistas.
+\item Aseguramiento del cumplimiento técnico y normativo.
+\end{itemize}
+
+\cvsection{Proyectos Destacados}
+
+\cvevent{Implementación de Call Center Completo}
+{}{}{}
+
+\begin{itemize}
+\item Diseño e implementación de infraestructura de telefonía IP.
+\item Configuración de servidores, troncales y grabaciones.
+\item Integración de métricas operativas y monitoreo.
+\item Optimización de procesos y tiempos de respuesta.
+\end{itemize}
+
+\divider
+
+\cvevent{Implementación de Infraestructura de Telecomunicaciones}
+{}{}{}
+
+\begin{itemize}
+\item Redes empresariales.
+\item Fibra óptica.
+\item Sistemas de videovigilancia.
+\item Redes inalámbricas y enlaces punto a punto.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% COLUMNA DERECHA
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\switchcolumn
+
+\cvsection{Perfil Profesional}
+
+\begin{quote}
+Profesional de Tecnologías de la Información con amplia experiencia en telecomunicaciones, infraestructura de redes, telefonía IP, plataformas educativas y gestión de proyectos tecnológicos. Orientado a resultados, innovación y mejora continua.
+\end{quote}
+
+\cvsection{Logros Destacados}
+
+\cvachievement{\faTrophy}
+{Implementación de Call Center}
+{Diseño e implementación completa de infraestructura de telefonía IP y monitoreo.}
+
+\divider
+
+\cvachievement{\faHeartbeat}
+{Persistencia y compromiso}
+{Cumplimiento de proyectos complejos hasta su puesta en marcha estable.}
+
+\divider
+
+\cvachievement{\faChartLine}
+{Optimización de procesos}
+{Reducción de tiempos de respuesta y mejora operativa.}
+
+\divider
+
+\cvachievement{\faTools}
+{Experiencia en Telecomunicaciones}
+{Integración de redes, VoIP, enlaces y plataformas tecnológicas.}
+
+\cvsection{Fortalezas}
+
+\cvtag{Liderazgo Técnico}
+\cvtag{Trabajo bajo presión}
+\cvtag{Resolución de problemas}
+
+\smallskip
+
+\cvtag{Telecomunicaciones}
+\cvtag{VoIP}
+\cvtag{Call Centers}
+\cvtag{Moodle}
+
+\smallskip
+
+\cvtag{Planeación}
+\cvtag{Capacitación}
+\cvtag{Innovación}
+
+\cvsection{Habilidades Técnicas}
+
+\cvtag{MikroTik}
+\cvtag{Linux}
+\cvtag{Docker}
+\cvtag{Python}
+
+\smallskip
+
+\cvtag{Angular}
+\cvtag{ERP}
+\cvtag{Asterisk}
+\cvtag{FreePBX}
+
+\smallskip
+
+\cvtag{Fibra Óptica}
+\cvtag{Microondas}
+\cvtag{Virtualización}
+\cvtag{CCTV}
+
+\cvsection{Idiomas}
+
+\cvskill{Español}{5}
+\divider
+\cvskill{Inglés}{2}
+
+\medskip
+
+\cvsection{Educación}
+
+\cvevent{Ingeniería en Electrónica y Telecomunicaciones}
+{Universidad Politécnica de Tulancingo}
+{2010 -- 2014}
+{Trunca}
+
+\divider
+
+\cvevent{TSU en Electrónica Industrial}
+{Colegio de Educación Profesional Técnica del Estado de Hidalgo}
+{2007 -- 2010}
+{}
+
+\cvsection{Certificaciones}
+
+\cvevent{MTCNA}
+{MikroTik Certified Network Associate}
+{}{}
+
+\divider
+
+\cvevent{DC-3 Trabajos en Alturas}
+{}{}{}
+
+\divider
+
+\cvevent{Curso de Python y Reconocimiento Facial con IA}
+{}{}{}
+
+\divider
+
+\cvevent{Cursos de Linux, Cisco, Fortinet, Moodle, Scrum y AWS}
+{}{}{}
+
+\cvsection{Referencias}
+
+\cvref{Lic. Mario Alberto Medina}
+{Totalplay}
+{mmedina@totalplay.com}
+{Pachuca de Soto}
+
+\divider
+
+\cvref{Mtro. Yannier Nieves Rivera}
+{Automatika}
+{yannier@gmail.com}
+{Pachuca de Soto}
+
+\divider
+
+\cvref{Lic. José Guadalupe Ángeles Tello}
+{Centro Universitario Hidalguense}
+{jose.angeles@cuh.mx}
+{Pachuca de Soto}
+
+\divider
+
+\cvref{Ing. Marco Antonio Olivas Rosas}
+{Exgeo Estudios}
+{perforaciones.marcolivas@gmail.com}
+{San Luis Potosí}
+
+\end{paracol}
+
+\end{document}
